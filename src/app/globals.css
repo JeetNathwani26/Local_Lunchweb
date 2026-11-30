@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-cyan:    #00D2FF;
+  --brand-blue:    #009CFF;
+  --status-live:   #00FFA3;
+  --whatsapp:      #25D366;
+  --font-satoshi:  'Satoshi', 'Hanken Grotesk', 'Segoe UI', sans-serif;
+  --font-mono:     'JetBrains Mono', monospace;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+}
